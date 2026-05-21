@@ -1705,12 +1705,22 @@ input, select, textarea {
 	border: none;
 }
 .project-item .project-image {
+width: 100%;
+max-width: 250px;
+aspect-ratio: 16/9;
+object-fit: cover;
+opacity: 0.7;
+transition: opacity 0.4s;
+height: 100%;
+display: block;
+}
+
+/* Ensure the Galaxy Shooter image always covers its container */
+#galaxyshooter-image {
 	width: 100%;
-	max-width: 250px;
-	aspect-ratio: 16/9;
+	height: 100%;
 	object-fit: cover;
-	opacity: 0.7;
-	transition: opacity 0.4s;
+	display: block;
 }
 .project-item .project-image:hover {
 	opacity: 1;
